@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 4.4)
+project(gnuCplot LANGUAGES C)
+add_executable(gnuCplot)
+
+target_sources(gnuCplot PRIVATE src/main.c)
+
